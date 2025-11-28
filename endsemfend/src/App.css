@@ -1,0 +1,41 @@
+/* General App Container */
+.app-container {
+  min-height: 100vh;
+  padding: 30px;
+  transition: background 0.3s ease, color 0.3s ease;
+  font-family: Arial, sans-serif;
+}
+
+/* Light Theme */
+.app-container.light {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* Dark Theme */
+.app-container.dark {
+  background: #121212;
+  color: #ffffff;
+}
+
+/* Toggle Button */
+.toggle-btn {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  background: #0066ff;
+  color: white;
+}
+
+/* Card Component */
+.card {
+  padding: 20px;
+  margin: 10px 0;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
